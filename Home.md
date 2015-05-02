@@ -1,4 +1,4 @@
-# Welcome to the SocialEngineering wiki!
+## Welcome to the SocialEngineering wiki!
          
 
 **Social Engineering: Hacking the Human OS** is a web game 
